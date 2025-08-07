@@ -1,0 +1,47 @@
+body {
+  margin: 0;
+  background: #121212;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+header {
+  text-align: center;
+  padding: 20px;
+  background: #1f1f1f;
+}
+h1 {
+  margin-bottom: 10px;
+}
+select {
+  margin: 5px;
+  padding: 10px;
+  font-size: 16px;
+}
+#versets {
+  padding: 20px;
+}
+.verset {
+  background: #1a1a1a;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  padding: 15px;
+}
+.arabe {
+  font-size: 24px;
+  color: #00ffc3;
+  text-align: right;
+  direction: rtl;
+}
+.phonetique {
+  color: #ffcc00;
+  font-style: italic;
+  margin-top: 5px;
+}
+.traduction {
+  color: #ffffff;
+  margin-top: 5px;
+}
+audio {
+  width: 100%;
+  margin-top: 10px;
+}
